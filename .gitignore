@@ -1,0 +1,14 @@
+# Real tenant details stay local
+scripts/ghostnet.config.json
+ghostnet.config.json
+
+# Never commit anything that looks like a secret or export
+*.pfx
+*.cer
+*.key
+*.onboarding*
+*Onboarding*.zip
+*.log
+logs/
+exports/
+_to_delete/

@@ -1,0 +1,7 @@
+{
+  "Name": "MyLab",
+  "TenantId": "00000000-0000-0000-0000-000000000000",
+  "AdminUpn": "adm-you@yourtenant.onmicrosoft.com",
+  "BreakGlassUpn": "breakglass@yourtenant.onmicrosoft.com",
+  "DeviceGroupName": "sg-lab-windows"
+}

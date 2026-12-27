@@ -30,6 +30,9 @@
     .\GhostNet-Intune-Baseline.ps1 -Mode Deploy -AsrMode Block     # later, after reviewing audit events
     .\GhostNet-Intune-Baseline.ps1 -Mode Deploy -UpdateExisting -WhatIf   # preview re-applying changed GN-* settings
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostnet-m365-baseline
+
 [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory)]

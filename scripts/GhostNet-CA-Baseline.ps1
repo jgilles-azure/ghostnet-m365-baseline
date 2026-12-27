@@ -18,6 +18,9 @@
     .\GhostNet-CA-Baseline.ps1 -Mode Enforce -WhatIf
     .\GhostNet-CA-Baseline.ps1 -Mode Enforce
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostnet-m365-baseline
+
 [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'High')]
 param(
     [Parameter(Mandatory)]

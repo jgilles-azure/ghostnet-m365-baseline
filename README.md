@@ -125,3 +125,9 @@ onboarding secret, and the missing SENSE Feature on Demand after a Home → Pro 
 ## Disclaimer
 
 Lab project. Review and test with `-WhatIf` before running against any tenant you care about.
+
+---
+
+© 2026 [Jeff Jean Gilles](https://github.com/jgilles-azure) · [LinkedIn](https://www.linkedin.com/in/jeff-jean-gilles-965297183) · [MIT License](LICENSE): you may reuse this, but keep my copyright notice.
+
+Independent project, not affiliated with or endorsed by Microsoft or any other company named here. Product names belong to their owners.
